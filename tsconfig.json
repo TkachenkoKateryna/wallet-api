@@ -19,5 +19,7 @@
     "strict": true,
     "strictPropertyInitialization": false,
     "types": ["vitest/globals", "node"]
-  }
+  },
+  // web/ is the Angular app with its own tsconfig; keep it out of the API's type check
+  "exclude": ["node_modules", "dist", "web"]
 }
